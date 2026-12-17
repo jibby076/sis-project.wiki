@@ -10,3 +10,5 @@
 - README, INSTALL and MANUAL. (PR #22)
 - Release: `develop` merged into `main` (PR #23), tag `v1.0`, and the image
   pushed to Docker Hub as `latest` and `v1.0`.
+- zip file and github repo submitted to blackboard
+
